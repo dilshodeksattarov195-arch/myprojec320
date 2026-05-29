@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderpync",
+        "uuid": 673600,
+        "checksum": "ok2cv9"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": false,
+        "mode": "production"
+    }
+}
